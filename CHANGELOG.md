@@ -1,5 +1,10 @@
 # Canopy patch notes
 
+## 2.17.1: Blender clouds for Canopy Skies (13 December 2026)
+- **Real volumetric clouds**: Canopy Skies now draws cloud banks rendered in Blender (Cycles volume scatter, from the CC0 "Clouds - Volume scatter" scene on Blend Swap). White banks for fog and snow, tinted to each planet's air; back-lit storm clouds with dark bellies on storm worlds.
+- **Blender lightning**: branching bolts with a blue glow strike in the distance during storms.
+- Clouds stay up in the sky and towards the edges, with a clear window in the middle so the reticle and HUD stay readable.
+
 ## 2.17.0: Canopy Skies, fleet carriers and settlements (13 December 2026)
 - **Canopy Skies**: our own weather, drawn by Canopy over the game, so it doesn't need a graphics mod. Snow and sleet streaming past, flakes and raindrops landing on the canopy glass, drifting fog banks, lightning, ash and blowing dust, all tinted by the planet's air. It follows your altitude: strongest near the ground, fading as you climb. Settings → Planet weather has a strength slider and wind sound. "Computer, skies off" / "skies on".
 - **Fleet carriers** ("Computer, find fleet carriers"): the nearest carriers with when each was last seen. Ones not seen for over three months are marked **missing**.

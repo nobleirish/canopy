@@ -41,7 +41,9 @@ Noble Irish), and Valve's OpenVR runtime (bin/openvr_api.dll, BSD-3-Clause, see
 bin/openvr_api.LICENSE.txt), the selfsigned package and its @peculiar
 certificate libraries (MIT, bundled in src/vendor/selfsigned.js), and in quest/ Meta's Immersive
 Web SDK and Three.js (both MIT), and in bin/edworld EDworld by Artur Bac (arturbac/edworld,
-MIT, see bin/edworld/LICENSE and bin/edworld/NOTICE for its own third-party parts). Exobiology pictures are loaded live from ed-dsn.net and are not part
+MIT, see bin/edworld/LICENSE and bin/edworld/NOTICE for its own third-party parts). The cloud images in src/renderer/sky are
+rendered from "Clouds - Volume scatter" (Blend Swap #81704, Creative Commons Zero 1.0, public domain);
+the lightning bolts are built and rendered in Blender by Canopy's own scripts (scripts/blender). Exobiology pictures are loaded live from ed-dsn.net and are not part
 of the Software.
 
 Elite Dangerous is a trademark of Frontier Developments. Canopy is an unofficial
