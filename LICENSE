@@ -1,0 +1,48 @@
+Canopy (formerly Cockpit Radio)
+Copyright (c) 2026 Noble Irish. All rights reserved.
+
+This software, including its source code, design, artwork, text, question bank
+and documentation (together, "the Software"), is the property of Noble Irish and
+is protected by copyright law.
+
+PERMITTED
+You may download an official release of Canopy published by Noble Irish and run it
+on your own computers for your own personal, non-commercial use.
+
+NOT PERMITTED without prior written permission from Noble Irish:
+  - copying, reproducing or republishing any part of the Software, including its
+    source code, in whole or in part;
+  - modifying, adapting, translating or creating derivative works based on it;
+  - distributing, selling, renting, sublicensing or hosting it, or any modified
+    version of it;
+  - using any part of it, including the source code, in another product or service;
+  - removing or altering this notice or any credits.
+
+Being able to see this source code on GitHub or elsewhere does not grant any of the
+rights above. Viewing and forking on GitHub happen only as GitHub's own Terms of
+Service require, and a fork carries no right to use, modify or distribute the code.
+
+For permission requests, contact Noble Irish through GitHub (github.com/nobleirish).
+
+NO WARRANTY
+The Software is provided "as is", without warranty of any kind, express or implied.
+In no event shall the author be liable for any claim, damages or other liability
+arising from the use of the Software, including the loss of in-game ships, cargo
+or credits.
+
+---
+Third-party parts keep their own licences and are not covered by the restrictions
+above: Transformers.js and ONNX Runtime Web (Apache-2.0 / MIT, in
+src/renderer/vendor), the red alert klaxon and the self-destruct alarm
+(src/renderer/sounds/, from the Freesound community on Pixabay, Pixabay Content
+License), the quiz buzzer (quiz-wrong.mp3, by eritnhut1992 on Pixabay, Pixabay
+Content License) and the quiz right-answer sound (quiz-right.mp3, supplied by
+Noble Irish), and Valve's OpenVR runtime (bin/openvr_api.dll, BSD-3-Clause, see
+bin/openvr_api.LICENSE.txt), the selfsigned package and its @peculiar
+certificate libraries (MIT, bundled in src/vendor/selfsigned.js), and in quest/ Meta's Immersive
+Web SDK and Three.js (both MIT), and in bin/edworld EDworld by Artur Bac (arturbac/edworld,
+MIT, see bin/edworld/LICENSE and bin/edworld/NOTICE for its own third-party parts). Exobiology pictures are loaded live from ed-dsn.net and are not part
+of the Software.
+
+Elite Dangerous is a trademark of Frontier Developments. Canopy is an unofficial
+fan-made tool and is not affiliated with or endorsed by Frontier Developments.

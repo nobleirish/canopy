@@ -1,0 +1,56 @@
+# Canopy patch notes
+
+## 2.15.0: Guardian and Thargoid sites (13 December 2026)
+- **"Computer, find Guardian sites" / "find Thargoid sites"**: the nearest ones you can land at, from Spansh. The nearest is copied for the galaxy map, and a card lists ten with their signals and any biology.
+- **Science officer**: calls out Guardian and Thargoid signals as your own scans find them, and says whether you can land there.
+
+## 2.14.0: Neutron highway
+- **"Computer, plot a neutron route to Colonia"**: a route through neutron stars from Spansh's plotter, using your ship's real jump range. Inti to Colonia: about 224 jumps instead of 441. Named destinations: Colonia, Sagittarius A* ("the core"), Beagle Point, Jackson's Lighthouse, Explorer's Anchorage, Sol, Shinrarta Dezhra, the Eagle Nebula, or any system.
+- **Follows you along it**: each waypoint is copied for the galaxy map as you arrive, and E.D. tells you what's next. If you wander off, E.D. copies the waypoint again.
+- **"Next waypoint"**, **"nearest neutron star"**, **"show the neutron route"**, **"cancel neutron route"**. The route survives restarts.
+
+## 2.13.0: Atmosphere finder
+- **"Computer, find landable atmosphere planets"** (or **"where can I see clouds"**): the nearest landable worlds with a thin atmosphere, where clouds and exobiology are. If the nearest is a long supercruise, E.D. suggests a quicker one.
+- **Science officer**: "we're close to one" when you jump into a system that has one, or your scan finds one.
+
+## 2.12.1
+- Weather lines now speak in E.D.'s voice, not Windows' own voice.
+- No more weather warnings out in empty space: living weather only speaks near a world with an atmosphere.
+
+## 2.12.0: Weather for each planet
+- **Match the planets** (on by default): snowstorms on icy worlds, geomagnetic storms with bright aurora on metal worlds, clear or cloudy skies on rocky ones, haze on volcanic ones. A world keeps its weather when you come back. **"Same weather everywhere"** turns it off.
+
+## 2.11.1
+- **Closing Canopy now closes it properly.** Closing the main window used to leave an invisible copy running that you had to end in Task Manager.
+
+## 2.11.0: Science officer and December news
+- **Science officer**: real astronomy about where you are, from your own scans: the star's type, temperature, mass and age; a moon's gravity, temperature, air and make-up; scooping, neutron jets, touchdown, codex finds. With a dry joke and the odd nod to old sci-fi films ("movie quotes off" to drop those).
+- **Ask any time**: "tell me about this star", "what is this planet", "science fact".
+- **Today's brief**: the Rhino for credits, Law & Disorder, the Copperhead and the Anaconda Mk II. The brief now scrolls when there are several stories.
+
+## 2.10.0: Planet weather (EDworld add-on)
+- **Real clouds, storms, aurora and snow** on worlds with an atmosphere, by EDworld (arturbac, MIT licence), bundled with Canopy.
+- **Settings → Planet weather → INSTALL**: finds Elite's game folder (Steam, Frontier, Epic), keeps EDHM, ReShade or EDVR working, and UNINSTALL puts the folder back as it was.
+- **"Clear skies"**, **"overcast"**, **"storms"**, **"hazy"**, **"more clouds"**, **"aurora storm"**, **"let it snow"**, **"living weather on"** (calm spells, fronts, storms that roll through and clear), **"how's the weather"**.
+- A Planet weather panel in Canopy Quest.
+
+## 2.9.1
+- In VR the panels show only in the headset; the desktop gets a small marker instead.
+- VR controller clicks work on every panel, and a joystick log helps sort out HOTAS detection.
+
+## 2.9.0: Canopy Quest
+- Canopy on a Meta Quest through the Quest browser, over your own Wi-Fi with a PIN: radio, ship and look controls in VR or on a flat remote. Off unless you turn it on.
+
+## 2.8.1 to 2.8.3: VR
+- VR hands with a cockpit-style pointer: point, pull the trigger to press, grip to move panels, both hands to resize.
+- **Ctrl+Alt+H** hides the panels, and brings them back if they've gone missing in game.
+- A comfort pass based on Meta's VR design guidance: bigger text and buttons, panels at a comfortable distance.
+
+## 2.8.0: Desktop or VR, and themes
+- A launcher: choose Desktop or VR (SteamVR overlays) at start.
+- Six themes: Elite, Code Rain, Christmas, Nebula, Black Hole and Hex Neon. Your own colours by RGB or hex, and adjustable glass tint.
+- Click both sticks together to call up the panels.
+
+---
+© 2026 Noble Irish. All rights reserved. Free to download and play; not to be copied, modified or redistributed. See LICENSE.
+Unofficial fan-made tool, not affiliated with or endorsed by Frontier Developments.
