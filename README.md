@@ -93,9 +93,13 @@ Arrive at a star or approach a planet or moon and the crew gives you one short, 
 
 ## Explore menu
 
-The compass button on the viewscreen (or *"Computer, explore"*) puts every finder on one screen as buttons: **planets with air**, **Guardian sites**, **Thargoid sites**, **lore sites**, **fleet carriers** (missing ones marked), **settlements**, **nearest neutron star**, and a **neutron route** box with quick picks (Colonia, Sagittarius A*, Beagle Point, Jackson's Lighthouse, Explorer's Anchorage, Sol, Shinrarta Dezhra, the Eagle Nebula). Voice commands still work.
+The compass button on the viewscreen (or *"Computer, explore"*) puts every finder on one screen as buttons: **planets with air**, **Guardian sites**, **Thargoid sites**, **lore sites**, **fleet carriers** (missing ones marked), **settlements**, **tech brokers**, **Jameson Memorial**, **where to buy the Rhino**, **an SRV** or **a Scorpion**, **nearest neutron star**, and a **neutron route** box with quick picks (Colonia, Sagittarius A*, Beagle Point, Jackson's Lighthouse, Explorer's Anchorage, Sol, Shinrarta Dezhra, the Eagle Nebula). Voice commands still work.
 
 **Lore sites** (*"Computer, find lore sites"*): the nearest places with a story from the [Galactic Encyclopedia of Commanders](https://edastro.com/gec/): Guardian ruin fields, Project Dynasty, megaship wrecks, memorials, tourist beacons, historic bases and deep-space outposts, each with its story.
+
+**Shopping and services** (2.18): *"Computer, find tech brokers"* (Human and Guardian), *"Jameson Memorial"* (Pilots Federation HQ, Shinrarta Dezhra, permit needed), *"where can I buy the Rhino"* (stations selling the Mk II Large Planetary Vehicle Hangar), *"where can I buy an SRV"* (Planetary Vehicle Hangar, Scarab included) and *"where can I buy a Scorpion"* (stations don't publish which SRVs they stock, so Canopy lists military ports with vehicle hangars, the usual place).
+
+**Search from anywhere**: the SEARCH FROM box at the top of Explore, or *"Computer, search from Colonia"*, makes every search start from that system instead of where you are. BACK TO HERE (or *"set location here"*) puts it back.
 
 ## Guardian and Thargoid sites
 

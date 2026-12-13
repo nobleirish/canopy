@@ -1,5 +1,14 @@
 # Canopy patch notes
 
+## 2.18.0: Shopping and services (13 December 2026)
+- **Tech brokers** ("Computer, find tech brokers"): the nearest Human and Guardian technology brokers.
+- **Jameson Memorial** ("Computer, Jameson Memorial"): the Pilots Federation's own starport in Shinrarta Dezhra, how far it is, copied for the galaxy map. Permit needed.
+- **Where to buy the Rhino**: the nearest stations selling the Mk II Large Planetary Vehicle Hangar it needs.
+- **Where to buy an SRV**: the nearest Planetary Vehicle Hangars (the Scarab comes with one).
+- **Scorpion**: stations don't publish which SRVs they stock, so Canopy points you to the nearest military ports with vehicle hangars, where it usually is.
+- **Search from anywhere**: a SEARCH FROM box at the top of Explore (or "Computer, search from Colonia") makes every search start from that system instead of where you are. BACK TO HERE puts it back.
+- All on the Explore menu, under SHOPPING & SERVICES.
+
 ## 2.17.2: Canopy Skies fix (13 December 2026)
 - **Canopy Skies now actually shows.** A typo in 2.17.0 broke the line that tells the weather layer which planet you're on, and a safety catch hid the error, so nothing was ever drawn. Fixed and checked with a real journal: on HIP 50698 A 1 the storm clouds, tinted by the silicate-vapour air, and the sleet now appear.
 - The first weather update is no longer lost while the layer is still loading.
