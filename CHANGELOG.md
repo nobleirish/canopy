@@ -1,5 +1,10 @@
 # Canopy patch notes
 
+## 2.21.1: The Fatherhood, longer (13 December 2026)
+- **The crest stays on the viewscreen** in the Fatherhood theme: big and faint behind the standby card when nothing's playing, and a small badge in the bottom corner over a video. Other themes don't have it.
+- **The intro is longer**, about ten seconds instead of four. Each part takes longer: the star's arrival, the band and lettering sweeps, and the face landing. There are now three shockwaves, and after "o7 COMMANDER" the motto types out letter by letter, followed by the squadron's name. At the end the crest glides down into its place on the viewscreen. Click the intro to skip it.
+- Behind the panels the crest's lettering now sways gently instead of turning all the way round, so it always reads.
+
 ## 2.21.0: The Fatherhood (13 December 2026)
 - **The Fatherhood theme**, for the squadron: *when the kids go to bed, we go to space*. Their crest, traced to a sharp vector, in deep space: orange on black, the blue-white star from their artwork, and an orange horizon line along the top as on their site. The crest sits behind the panels as a faint watermark: its lettering turns slowly, the face breathes, and a glint crosses it now and then.
 - **The Fatherhood intro**: the star streaks in to the crest's shoulder, the outer band sweeps round, then the lettering the other way, the face lands with a glitch, a glint and a double shockwave, and *o7 COMMANDER*. It plays when the theme comes on, when Canopy starts with it, and on *"Computer, Fatherhood"*.

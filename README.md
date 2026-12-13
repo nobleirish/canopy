@@ -418,7 +418,7 @@ Each hit flashes the bar, and the lost chunk stays white for a moment before dra
 
 ## Red alert and Predator mode
 
-**New in 2.21:** The Fatherhood theme, for the squadron, with their crest and an animated intro (*"Computer, Fatherhood theme"*).
+**New in 2.21:** The Fatherhood theme, for the squadron, with their crest on the viewscreen and a ten-second animated intro (*"Computer, Fatherhood theme"*).
 
 **New in 2.20:** in Predator mode the viewscreen blacks out everything but the fight (first attacker, lock threat, aim points, fire, and the target's name, wanted status and health), and kills come with a snobby eulogy for the pilot.
 
