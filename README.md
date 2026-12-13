@@ -93,7 +93,7 @@ Arrive at a star or approach a planet or moon and the crew gives you one short, 
 
 ## Explore menu
 
-The compass button on the viewscreen (or *"Computer, explore"*) puts every finder on one screen as buttons: **planets with air**, **Guardian sites**, **Thargoid sites**, **lore sites**, **nearest neutron star**, and a **neutron route** box with quick picks (Colonia, Sagittarius A*, Beagle Point, Jackson's Lighthouse, Explorer's Anchorage, Sol, Shinrarta Dezhra, the Eagle Nebula). Voice commands still work.
+The compass button on the viewscreen (or *"Computer, explore"*) puts every finder on one screen as buttons: **planets with air**, **Guardian sites**, **Thargoid sites**, **lore sites**, **fleet carriers** (missing ones marked), **settlements**, **nearest neutron star**, and a **neutron route** box with quick picks (Colonia, Sagittarius A*, Beagle Point, Jackson's Lighthouse, Explorer's Anchorage, Sol, Shinrarta Dezhra, the Eagle Nebula). Voice commands still work.
 
 **Lore sites** (*"Computer, find lore sites"*): the nearest places with a story from the [Galactic Encyclopedia of Commanders](https://edastro.com/gec/): Guardian ruin fields, Project Dynasty, megaship wrecks, memorials, tourist beacons, historic bases and deep-space outposts, each with its story.
 
@@ -104,6 +104,10 @@ The compass button on the viewscreen (or *"Computer, explore"*) puts every finde
 ## Neutron highway
 
 *"Computer, plot a neutron route to Colonia"* (or Sagittarius A*, Beagle Point, Jackson's Lighthouse, Explorer's Anchorage, or any system) plots a route through neutron stars with [Spansh](https://spansh.co.uk/plotter), using your ship's jump range from the journal. From Inti to Colonia that's about 224 jumps instead of 441. The first waypoint is copied for the galaxy map; as you arrive at each one, E.D. says what's next and copies it. *"Next waypoint"*, *"nearest neutron star"*, *"show the neutron route"*, *"cancel neutron route"*. The route card on the viewscreen marks the neutron stars; click any waypoint to copy it.
+
+## Canopy Skies
+
+Canopy's own weather layer, drawn over the game: snow and sleet streaming past, flakes and raindrops on the canopy glass, fog banks, lightning, ash and blowing dust, tinted by the planet's air. It follows your altitude from Elite, strongest near the ground and gone in supercruise, and needs no graphics mod. Settings → Planet weather; *"Computer, skies off"* / *"skies on"*. Elite must be in borderless or windowed mode.
 
 ## Atmosphere finder
 

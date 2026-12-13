@@ -1,5 +1,12 @@
 # Canopy patch notes
 
+## 2.17.0: Canopy Skies, fleet carriers and settlements (13 December 2026)
+- **Canopy Skies**: our own weather, drawn by Canopy over the game, so it doesn't need a graphics mod. Snow and sleet streaming past, flakes and raindrops landing on the canopy glass, drifting fog banks, lightning, ash and blowing dust, all tinted by the planet's air. It follows your altitude: strongest near the ground, fading as you climb. Settings → Planet weather has a strength slider and wind sound. "Computer, skies off" / "skies on".
+- **Fleet carriers** ("Computer, find fleet carriers"): the nearest carriers with when each was last seen. Ones not seen for over three months are marked **missing**.
+- **Settlements** ("Computer, find settlements"): the nearest planetary settlements, with their body, air, economy and pads.
+- Both are on the **Explore** menu.
+- **EDworld**: Elite's 4.5 update (9 December) stopped EDworld's clouds drawing; this has been reported to EDworld's author. Canopy Skies works meanwhile.
+
 ## 2.16.0: Explore menu and lore sites (13 December 2026)
 - **EXPLORE button** (the compass on the viewscreen's top bar, or "Computer, explore"): every finder on one screen as buttons: planets with air, Guardian sites, Thargoid sites, lore sites, nearest neutron star, and a neutron route box with quick picks (Colonia, Sagittarius A*, Beagle Point, Jackson's Lighthouse, Explorer's Anchorage, Sol, Shinrarta Dezhra, the Eagle Nebula). Voice commands still work.
 - **Lore sites** ("Computer, find lore sites"): the nearest places with a story from the Galactic Encyclopedia of Commanders (EDAstro): Guardian ruin fields, Project Dynasty, megaship wrecks, memorials, tourist beacons, historic bases and deep-space outposts, each with its story.
