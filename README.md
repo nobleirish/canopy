@@ -75,7 +75,7 @@ Put the panel in Borderless mode on the right side of your view, set the glass l
 
 When Canopy starts, the launcher asks how you're flying: **Desktop** (the panels as windows on your monitors, as before) or **VR** (the panels inside the headset, round the cockpit). Pick a theme there too, and tick *Remember my choice* to skip it next time. `Canopy.exe --vr` or `--desktop` skips the launcher (that's what Steam's launch options will use).
 
-**Themes:** Elite, Code Rain, Christmas, Nebula, Black Hole and Hex Neon. Any of them can take your own colour: pick one in the launcher (colour picker or hex code), or say *"Computer, theme colour hot pink"* or *"Computer, hex zero zero E five F F"*. Shields stay blue and danger stays red whatever the colour.
+**Themes:** Elite, Code Rain, Christmas, Nebula, Black Hole, Hex Neon and The Fatherhood. Any of them can take your own colour: pick one in the launcher (colour picker or hex code), or say *"Computer, theme colour hot pink"* or *"Computer, hex zero zero E five F F"*. Shields stay blue and danger stays red whatever the colour.
 
 **Glass:** *"Computer, glass mode"* makes the panels see-through; *"solid mode"* makes them opaque. *"Clearer"* and *"darker"* step through clear, light, medium, heavy and solid, or say *"glass tint 40 percent"*.
 
@@ -417,6 +417,8 @@ Each hit flashes the bar, and the lost chunk stays white for a moment before dra
 - **Keys needed:** *Cycle next subsystem* and *Cycle previous subsystem* must have keyboard keys in Elite's controls.
 
 ## Red alert and Predator mode
+
+**New in 2.21:** The Fatherhood theme, for the squadron, with their crest and an animated intro (*"Computer, Fatherhood theme"*).
 
 **New in 2.20:** in Predator mode the viewscreen blacks out everything but the fight (first attacker, lock threat, aim points, fire, and the target's name, wanted status and health), and kills come with a snobby eulogy for the pilot.
 

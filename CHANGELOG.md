@@ -1,5 +1,11 @@
 # Canopy patch notes
 
+## 2.21.0: The Fatherhood (13 December 2026)
+- **The Fatherhood theme**, for the squadron: *when the kids go to bed, we go to space*. Their crest, traced to a sharp vector, in deep space: orange on black, the blue-white star from their artwork, and an orange horizon line along the top as on their site. The crest sits behind the panels as a faint watermark: its lettering turns slowly, the face breathes, and a glint crosses it now and then.
+- **The Fatherhood intro**: the star streaks in to the crest's shoulder, the outer band sweeps round, then the lettering the other way, the face lands with a glitch, a glint and a double shockwave, and *o7 COMMANDER*. It plays when the theme comes on, when Canopy starts with it, and on *"Computer, Fatherhood"*.
+- Pick it in the launcher, or say *"Computer, Fatherhood theme"*.
+- The crest is used with the squadron's blessing.
+
 ## 2.20.0: Predator blackout (13 December 2026)
 - **Blackout**: when Predator is on, the viewscreen goes black and shows only the fight: FIRST ATTACKER, LOCK THREAT, SHIELDS, ARMOUR, THRUSTERS, POWER PLANT, WEAPONS, FIRE, MISSILES, ALPHA, and the target's name, WANTED status and health (shields, hull, the module you're aiming at). Bigger buttons, bigger target card, nothing else in the way. FSD, defence, power and stand down still work by voice.
 - A playing video pauses for the hunt and picks up again when Predator stands down.
