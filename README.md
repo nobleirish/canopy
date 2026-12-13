@@ -91,6 +91,12 @@ When Canopy starts, the launcher asks how you're flying: **Desktop** (the panels
 
 Arrive at a star or approach a planet or moon and the crew gives you one short, real fact about it, using the numbers from your own scan: the star's temperature, mass and age, a moon's gravity, temperature, air and make-up, why black holes bend starlight, what a neutron jet actually is. With a dry joke and, now and then, a nod to old sci-fi films. Ask any time: *"Computer, tell me about this star"*, *"what is this planet"*, *"science fact"*. *"Science officer off"* mutes it; *"movie quotes off"* keeps the facts and drops the film nods.
 
+## Explore menu
+
+The compass button on the viewscreen (or *"Computer, explore"*) puts every finder on one screen as buttons: **planets with air**, **Guardian sites**, **Thargoid sites**, **lore sites**, **nearest neutron star**, and a **neutron route** box with quick picks (Colonia, Sagittarius A*, Beagle Point, Jackson's Lighthouse, Explorer's Anchorage, Sol, Shinrarta Dezhra, the Eagle Nebula). Voice commands still work.
+
+**Lore sites** (*"Computer, find lore sites"*): the nearest places with a story from the [Galactic Encyclopedia of Commanders](https://edastro.com/gec/): Guardian ruin fields, Project Dynasty, megaship wrecks, memorials, tourist beacons, historic bases and deep-space outposts, each with its story.
+
 ## Guardian and Thargoid sites
 
 *"Computer, find Guardian sites"* or *"find Thargoid sites"* lists the nearest ones you can land at, from [Spansh](https://spansh.co.uk/): from Inti, the nearest Thargoid site is HR 1358 AB 9 e (108 ly) and the nearest Guardian site is HIP 22460 10 b (321 ly). The nearest is copied for the galaxy map. When your own scans pick up Guardian or Thargoid signals, the science officer tells you.

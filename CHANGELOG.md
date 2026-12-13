@@ -1,5 +1,10 @@
 # Canopy patch notes
 
+## 2.16.0: Explore menu and lore sites (13 December 2026)
+- **EXPLORE button** (the compass on the viewscreen's top bar, or "Computer, explore"): every finder on one screen as buttons: planets with air, Guardian sites, Thargoid sites, lore sites, nearest neutron star, and a neutron route box with quick picks (Colonia, Sagittarius A*, Beagle Point, Jackson's Lighthouse, Explorer's Anchorage, Sol, Shinrarta Dezhra, the Eagle Nebula). Voice commands still work.
+- **Lore sites** ("Computer, find lore sites"): the nearest places with a story from the Galactic Encyclopedia of Commanders (EDAstro): Guardian ruin fields, Project Dynasty, megaship wrecks, memorials, tourist beacons, historic bases and deep-space outposts, each with its story.
+- **Crew manual**: "What's new" and an Explore chapter, in the app ("Computer, help") and the PDF.
+
 ## 2.15.0: Guardian and Thargoid sites (13 December 2026)
 - **"Computer, find Guardian sites" / "find Thargoid sites"**: the nearest ones you can land at, from Spansh. The nearest is copied for the galaxy map, and a card lists ten with their signals and any biology.
 - **Science officer**: calls out Guardian and Thargoid signals as your own scans find them, and says whether you can land there.
