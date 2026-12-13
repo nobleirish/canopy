@@ -226,7 +226,9 @@ The first time Canopy starts each day, a short news brief appears on the viewscr
 
 The news lives in `src/news.json` and ships with each Canopy update, so every release can bring a better brief. Items can carry a countdown to a date on the commander's own clock, and switch to an "after" message once it passes. The first item: GTA VI unlocking at midnight local time on 19 November 2026.
 
-## The quiz: easy, normal or live fire
+## The quiz: easy, normal, legacy or live fire
+
+**LEGACY** (*"Computer, legacy quiz"*): ten from 54 hard questions for veterans. HARD now mixes them in.
 
 Elite Dangerous trivia. Say **"Computer, quiz"** and choose a difficulty (or say "Computer, easy quiz", "normal quiz", "hard quiz"):
 
@@ -242,7 +244,7 @@ Everything below about terms, the countdown and the hand-over applies to **Hard*
 
 
 - **Terms first, every game:** a warning screen names your ship and its rebuy. Nothing starts until you say **"I accept"** (or click). "Decline" walks away.
-- **The set:** 10 questions from a bank of 181, with adult humour (ships and makers, ranks, engineers and their bribes, rare goods, docking, community slang, Odyssey on foot, fleet carriers, Powerplay, Thargoids and Guardians, Elite history back to 1984). Canopy remembers what you've been asked, even after a restart, and works through the whole bank before any question comes round again. Three answers per question in quiz-show lozenges: say **A, B or C**, "alpha/bravo/charlie", "option two", or the answer itself (no wake word while the quiz is up). Your choice locks in orange, then the reveal: a right-answer sting, or the buzzer.
+- **The set:** 10 questions from a bank of 235, with adult humour (ships and makers, ranks, engineers and their bribes, rare goods, docking, community slang, Odyssey on foot, fleet carriers, Powerplay, Thargoids and Guardians, Elite history back to 1984). Canopy remembers what you've been asked, even after a restart, and works through the whole bank before any question comes round again. Three answers per question in quiz-show lozenges: say **A, B or C**, "alpha/bravo/charlie", "option two", or the answer itself (no wake word while the quiz is up). Your choice locks in orange, then the reveal: a right-answer sting, or the buzzer.
 - **Two strikes and E.D. turns on you:** from the second wrong answer it roasts you out loud and on screen ("You call yourself a Commander?", "I'm warming up the escape pod. Just for me."), and it gets worse during the countdown.
 - **Four strikes before the set is finished:** the self-destruct arms, with the klaxon and the countdown on the radio panel. You have **60 seconds to get 3 more right**. Do it and the sequence aborts. There's no quitting once armed.
 - **Fail:** at zero E.D. opens your right panel, and "abort" is refused because you agreed to the terms. The final press, Ship › Functions › Self Destruct, is yours to honour: Elite has no key for self-destruct, and Canopy won't click through menus blind. If you press it, the game logs it and the screens play the explosion.
@@ -415,6 +417,8 @@ Each hit flashes the bar, and the lost chunk stays white for a moment before dra
 - **Keys needed:** *Cycle next subsystem* and *Cycle previous subsystem* must have keyboard keys in Elite's controls.
 
 ## Red alert and Predator mode
+
+**New in 2.19:** Predator switches itself on when you're shot at or interdicted (screens, music and callouts only: Canopy presses no keys for it), with a command panel on the left of the viewscreen (lock threat; aim for shields, armour, thrusters, power plant, FSD, weapons, distributor; fire; defences; pips) and Halo-style kill streaks: DOUBLE KILL, TRIPLE KILL, OVERKILL and beyond, sprees and PAYBACK, as animated medals on the skull.
 
 **Red alert** goes off by itself when the ship takes a beating:
 - **Shields down:** your shields collapse.

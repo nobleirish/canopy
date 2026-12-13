@@ -1,5 +1,15 @@
 # Canopy patch notes
 
+## 2.19.0: Predator 2 and the legacy quiz (13 December 2026)
+- **Auto-engage**: Predator protocol switches itself on when you're shot at or interdicted, and E.D. calls it ("Interdiction by Jax Ransom! Predator protocol engaged."). Your interdictor is flagged FIRST ATTACKER, and ATTACKER on the target card once you lock them. It stands down after 90 quiet seconds. Canopy presses no keys for this: the screens change, the ship is yours.
+- **Predator panel** on the left of the viewscreen: LOCK THREAT, NEXT HOSTILE; aim for SHIELDS, ARMOUR (hull), THRUSTERS, POWER PLANT, FSD, WEAPONS, DISTRIBUTOR (the one you're on lights up); FIRE, MISSILES, ALPHA; CHAFF, HEAT SINK, SCB, BOOST; WEP, SYS, ENG, BAL; STAND DOWN. Each button is one order to E.D. Folds away.
+- **Kill streaks**: DOUBLE KILL, TRIPLE KILL, OVERKILL, KILLSTORM, SUPERNOVA, EXTINCTION EVENT, BLACK HOLE, for kills within 15 seconds. The skull takes the streak colour, earlier skulls fly in behind it, and an animated medal slams in with a skull per kill.
+- **Sprees** (kills without dying): HUNTING SPREE, APEX PREDATOR, UNSTOPPABLE, GRIM REAPER, DEATH INCARNATE, ELITE. SPREE OVER when you die. **PAYBACK** for killing the ship that interdicted you.
+- Combat bonds and commander kills now count towards the tally and streaks, with bounties (a wanted ship in a combat zone counts once).
+- "E.D., target the hull" / "target their armour" clears the subsystem lock.
+- Fixed: "cease fire" and "hold fire" were heard as "fire".
+- **Legacy quiz**: 54 hard questions for veterans (1984, every rank ladder, shipyards, engineers, the Galnet years, the Thargoid wars). "Computer, legacy quiz". HARD now mixes them in. 235 questions in all.
+
 ## 2.18.0: Shopping and services (13 December 2026)
 - **Tech brokers** ("Computer, find tech brokers"): the nearest Human and Guardian technology brokers.
 - **Jameson Memorial** ("Computer, Jameson Memorial"): the Pilots Federation's own starport in Shinrarta Dezhra, how far it is, copied for the galaxy map. Permit needed.
