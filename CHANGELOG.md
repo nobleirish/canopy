@@ -1,5 +1,10 @@
 # Canopy patch notes
 
+## 2.17.2: Canopy Skies fix (13 December 2026)
+- **Canopy Skies now actually shows.** A typo in 2.17.0 broke the line that tells the weather layer which planet you're on, and a safety catch hid the error, so nothing was ever drawn. Fixed and checked with a real journal: on HIP 50698 A 1 the storm clouds, tinted by the silicate-vapour air, and the sleet now appear.
+- The first weather update is no longer lost while the layer is still loading.
+- Errors in the weather hooks are now written to Canopy's log instead of vanishing.
+
 ## 2.17.1: Blender clouds for Canopy Skies (13 December 2026)
 - **Real volumetric clouds**: Canopy Skies now draws cloud banks rendered in Blender (Cycles volume scatter, from the CC0 "Clouds - Volume scatter" scene on Blend Swap). White banks for fog and snow, tinted to each planet's air; back-lit storm clouds with dark bellies on storm worlds.
 - **Blender lightning**: branching bolts with a blue glow strike in the distance during storms.
