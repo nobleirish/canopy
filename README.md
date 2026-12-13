@@ -418,6 +418,8 @@ Each hit flashes the bar, and the lost chunk stays white for a moment before dra
 
 ## Red alert and Predator mode
 
+**New in 2.20:** in Predator mode the viewscreen blacks out everything but the fight (first attacker, lock threat, aim points, fire, and the target's name, wanted status and health), and kills come with a snobby eulogy for the pilot.
+
 **New in 2.19:** Predator switches itself on when you're shot at or interdicted (screens, music and callouts only: Canopy presses no keys for it), with a command panel on the left of the viewscreen (lock threat; aim for shields, armour, thrusters, power plant, FSD, weapons, distributor; fire; defences; pips) and Halo-style kill streaks: DOUBLE KILL, TRIPLE KILL, OVERKILL and beyond, sprees and PAYBACK, as animated medals on the skull.
 
 **Red alert** goes off by itself when the ship takes a beating:

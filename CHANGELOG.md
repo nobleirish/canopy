@@ -1,5 +1,12 @@
 # Canopy patch notes
 
+## 2.20.0: Predator blackout (13 December 2026)
+- **Blackout**: when Predator is on, the viewscreen goes black and shows only the fight: FIRST ATTACKER, LOCK THREAT, SHIELDS, ARMOUR, THRUSTERS, POWER PLANT, WEAPONS, FIRE, MISSILES, ALPHA, and the target's name, WANTED status and health (shields, hull, the module you're aiming at). Bigger buttons, bigger target card, nothing else in the way. FSD, defence, power and stand down still work by voice.
+- A playing video pauses for the hunt and picks up again when Predator stands down.
+- **Snobby eulogies**: kills in Predator mode get a posh, insufferable remark about the pilot who died, by name when you'd scanned them ("Jax Ransom flew that Python like it was a hire car.", "184,250 credits for Jax Ransom? Somebody overpaid.").
+- The kill belongs to the skull: the old TARGET ELIMINATED banner no longer shows through behind it, and the screen goes fully black for the medals.
+- Switch the blackout off in the viewscreen's settings (PREDATOR BLACKOUT).
+
 ## 2.19.0: Predator 2 and the legacy quiz (13 December 2026)
 - **Auto-engage**: Predator protocol switches itself on when you're shot at or interdicted, and E.D. calls it ("Interdiction by Jax Ransom! Predator protocol engaged."). Your interdictor is flagged FIRST ATTACKER, and ATTACKER on the target card once you lock them. It stands down after 90 quiet seconds. Canopy presses no keys for this: the screens change, the ship is yours.
 - **Predator panel** on the left of the viewscreen: LOCK THREAT, NEXT HOSTILE; aim for SHIELDS, ARMOUR (hull), THRUSTERS, POWER PLANT, FSD, WEAPONS, DISTRIBUTOR (the one you're on lights up); FIRE, MISSILES, ALPHA; CHAFF, HEAT SINK, SCB, BOOST; WEP, SYS, ENG, BAL; STAND DOWN. Each button is one order to E.D. Folds away.
