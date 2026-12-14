@@ -8,6 +8,7 @@
   - **The crest**: its rings and lettering sweep round in opposite directions, the rat lands with a flash, and three shockwaves go out. *"We have fuel."* The motto, COLLOCARE OCCASIONEM LIBERABUNTUR, types out letter by letter, then *"You don't. Any questions?"*
   - **The end**: the crest glides away to the viewscreen. Click the intro to skip it.
 - Pick it in the launcher, or say *"Computer, Fuel Rats theme"*. *"Computer, Fuel Rats"*, *"we have fuel"* or *"rat signal"* plays the intro.
+- **"Computer, show intro"** plays the intro of the theme you're in, the Fuel Rats or the Fatherhood. You can also type *show intro* in the viewscreen's command box.
 - The crest is used with the Rats' blessing.
 
 ## 2.22.1: EDCAS for planet visuals (14 December 2026)
