@@ -1,5 +1,13 @@
 # Canopy patch notes
 
+## 2.22.0: Installer and updates (14 December 2026)
+- **Canopy Setup**: Canopy now comes as an installer (`Canopy-Setup-2.22.0.exe`). It installs for you alone with no admin rights needed, lets you pick the folder, adds Start menu and desktop shortcuts, and comes with an uninstaller. Your settings carry over from the zip version.
+- **Canopy updates itself**: it checks GitHub when it starts and every six hours. A new version downloads in the background and installs when you close Canopy, or straight away with **RESTART & UPDATE**. E.D. tells you when one's ready.
+- **Pre-flight updates**: the pre-flight window opens with Canopy, SrvSurvey and EDCoPilot listed, each with its version and an **UPDATE** button when there's something new. **UPDATE ALL** does them in turn, Canopy last because it restarts. Everything's up to date before you press launch.
+  - **SrvSurvey**: the Microsoft Store build updates through the Store. The GitHub build is downloaded from its official releases, the old version removed and the new one installed, as its author describes. Confirm in its two windows; your surveys are kept.
+  - **EDCoPilot**: it fetches its own updates while it runs, and its launcher puts them in when it next starts. When one is waiting, UPDATE starts it through its launcher. Canopy never changes EDCoPilot's files.
+- Voice: *"Computer, check for updates"*, *"update everything"*, *"update Canopy"*, *"update SrvSurvey"*, *"update EDCoPilot"*. *"Computer, pre-flight"* opens the pre-flight window.
+
 ## 2.21.1: The Fatherhood, longer (13 December 2026)
 - **The crest stays on the viewscreen** in the Fatherhood theme: big and faint behind the standby card when nothing's playing, and a small badge in the bottom corner over a video. Other themes don't have it.
 - **The intro is longer**, about ten seconds instead of four. Each part takes longer: the star's arrival, the band and lettering sweeps, and the face landing. There are now three shockwaves, and after "o7 COMMANDER" the motto types out letter by letter, followed by the squadron's name. At the end the crest glides down into its place on the viewscreen. Click the intro to skip it.

@@ -31,9 +31,9 @@ Both come from the same file (`src/renderer/manual-data.js`). After editing it, 
 
 ## Install
 
-1. Unzip `Canopy-win32-x64.zip` anywhere (for example `C:\Games\Canopy`).
-2. Run `Canopy.exe`. Windows SmartScreen may warn because the app isn't code-signed. Choose **More info → Run anyway**.
-   The first run puts a **Canopy shortcut on your desktop and in the Start menu**. When you unzip a newer version and run it, the shortcuts are pointed at the new copy. If you delete a shortcut it stays deleted; Systems → **DESKTOP SHORTCUT** puts it back.
+1. Download **Canopy-Setup-x.y.z.exe** from the [latest release](https://github.com/nobleirish/canopy/releases/latest) and run it. Windows SmartScreen may warn because the app isn't code-signed: choose **More info → Run anyway**.
+2. Pick where to install it (it installs just for you, no admin rights needed). It adds **Canopy** to the desktop and the Start menu, and an uninstaller in Windows' Apps list. Coming from the zip version? Your settings carry over; you can delete the old folder.
+   From then on Canopy **updates itself**: it checks this GitHub page when it starts and every six hours, downloads a new version in the background and installs it when you close Canopy (or now, from pre-flight).
 3. Run Elite in **Borderless** (or windowed) mode so the panel can sit on top. Exclusive fullscreen will cover it.
 
 ## First flight
@@ -281,6 +281,8 @@ Inara opens on the viewscreen, with searches that start from **the star system y
 
 ## Pre-flight: one button starts everything
 
+**New in 2.22: updates before you fly.** The top of pre-flight lists Canopy, SrvSurvey and EDCoPilot with their versions and an **UPDATE** button when there's something new, plus **UPDATE ALL**. Canopy updates itself from this GitHub page (in the background; it installs when you close Canopy, or now with RESTART & UPDATE). SrvSurvey updates through the Microsoft Store or from its own GitHub releases. EDCoPilot updates through its own launcher. Say *"Computer, check for updates"* or *"update everything"*.
+
 When Canopy opens, the pre-flight terminal opens with it. Press **BEGIN PRE-FLIGHT** (or Enter) and it brings your crew online one program at a time, so your PC isn't hit by everything at once:
 
 | Order | Program | Waits after it starts |
@@ -417,6 +419,8 @@ Each hit flashes the bar, and the lost chunk stays white for a moment before dra
 - **Keys needed:** *Cycle next subsystem* and *Cycle previous subsystem* must have keyboard keys in Elite's controls.
 
 ## Red alert and Predator mode
+
+**New in 2.22:** Canopy comes as an installer and updates itself, and pre-flight updates SrvSurvey and EDCoPilot too, one click each, before you launch Elite.
 
 **New in 2.21:** The Fatherhood theme, for the squadron, with their crest on the viewscreen and a ten-second animated intro (*"Computer, Fatherhood theme"*).
 
