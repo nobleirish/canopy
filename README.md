@@ -424,7 +424,9 @@ Each hit flashes the bar, and the lost chunk stays white for a moment before dra
 
 ## Red alert and Predator mode
 
-**New in 2.23:** The Fuel Rats theme, in black, white and fuel amber, with their crest on the viewscreen and a rescue-run intro (*"Computer, Fuel Rats theme"*). **New in 2.24:** the Elite theme opens with the cockpit powering up and Canopy's own emblem, and there's a history of the game from 1984 (*"Computer, Elite history"*) and of each community: *"Computer, Fuel Rats history"* or *"Fatherhood history"*.
+**New in 2.23:** The Fuel Rats theme, in black, white and fuel amber, with their crest on the viewscreen and a rescue-run intro (*"Computer, Fuel Rats theme"*). **New in 2.25:** Hostile scan. When a scan shows a wanted, enemy or hostile ship, the viewscreen strobes red and blue, a target card shows the ship (with its picture where Canopy has one), and E.D. says who it is. One-press buttons for weapons and modules; Canopy never arms, locks or fires by itself.
+
+**New in 2.24:** the Elite theme opens with the cockpit powering up and Canopy's own emblem, and there's a history of the game from 1984 (*"Computer, Elite history"*) and of each community: *"Computer, Fuel Rats history"* or *"Fatherhood history"*.
 
 **New in 2.22:** Canopy comes as an installer and updates itself, and pre-flight updates SrvSurvey and EDCoPilot too, one click each, before you launch Elite.
 

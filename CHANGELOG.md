@@ -1,5 +1,15 @@
 # Canopy patch notes
 
+## 2.25.0: Hostile scan (14 December 2026)
+- **Hostile scan**: outside Predator mode, a scan that shows a hostile sets off the alert. That's a ship that's wanted, has a warrant, is an enemy or a hunter, or is shooting at you. Red and blue police lights strobe round the viewscreen, then settle to a glow. A target card shows:
+  - the ship's picture, or a target bracket if Canopy doesn't have one yet
+  - **WANTED / ENEMY / WARRANT / HUNTER / ATTACKING**, **CMDR or NPC**, and **LAWLESS SPACE** in an anarchy system
+  - the ship, pilot and rank, faction and bounty
+- **E.D. tells you**: *"Wanted. Jax Ruiz, Sidewinder, bounty 24,500 credits. Say weapons hot, then target power plant."* Once per target every few minutes, with a short siren.
+- **One-press deck on the card**: WEAPONS HOT, POWER PLANT, DRIVES, SHIELDS, FSD, DISTRIBUTOR, HULL. Each is one command, the same as saying it. Canopy never arms, locks or fires by itself: Frontier doesn't allow automation, so you choose when.
+- **Ship pictures**: the first ship art is in (the Sidewinder), and more follows as each drawing is matched to its ship.
+- **Automatic target refresh switched off**: during a fight, Canopy used to cycle the target's subsystems by itself every couple of seconds to keep shields and hull up to date. That's automation, which Frontier doesn't allow, so it's now off for everyone. Target readings update when the game reports them: when you lock, when the scan advances and when you change subsystem.
+
 ## 2.24.1: E.D. reads the whole history, and Canopy Skies switched off (14 December 2026)
 - **Canopy Skies switched off**: Canopy's own weather layer didn't look like Elite, so it no longer draws anything over the game. That was the snow, sleet, fog and lightning, with cloud banks rendered in Blender. Planet visuals come from **EDCAS** for now (pre-flight → GET IT), and from ED Atmospheres (Killer Tofu) once it's released. Settings → Planet weather says so, and *"Computer, skies on"* just tells you it's off. The code stays in Canopy, switched off, in case it's ever wanted back.
 - The weather voice commands now point to EDCAS instead of asking you to install EDworld, which no longer draws clouds.
