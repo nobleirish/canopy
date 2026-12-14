@@ -7,7 +7,7 @@
   - the ship, pilot and rank, faction and bounty
 - **E.D. tells you**: *"Wanted. Jax Ruiz, Sidewinder, bounty 24,500 credits. Say weapons hot, then target power plant."* Once per target every few minutes, with a short siren.
 - **One-press deck on the card**: WEAPONS HOT, POWER PLANT, DRIVES, SHIELDS, FSD, DISTRIBUTOR, HULL. Each is one command, the same as saying it. Canopy never arms, locks or fires by itself: Frontier doesn't allow automation, so you choose when.
-- **Ship pictures**: the first ship art is in (the Sidewinder), and more follows as each drawing is matched to its ship.
+- **Ship pictures**: line drawings of 35 ships, plus the Scarab SRV, show on the card. Ships without one, like the Mamba and the newest ships, show a target bracket.
 - **Automatic target refresh switched off**: during a fight, Canopy used to cycle the target's subsystems by itself every couple of seconds to keep shields and hull up to date. That's automation, which Frontier doesn't allow, so it's now off for everyone. Target readings update when the game reports them: when you lock, when the scan advances and when you change subsystem.
 
 ## 2.24.1: E.D. reads the whole history, and Canopy Skies switched off (14 December 2026)
