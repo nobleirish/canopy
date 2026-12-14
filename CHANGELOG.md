@@ -1,6 +1,9 @@
 # Canopy patch notes
 
-## 2.24.1: E.D. reads the whole history (14 December 2026)
+## 2.24.1: E.D. reads the whole history, and Canopy Skies switched off (14 December 2026)
+- **Canopy Skies switched off**: Canopy's own weather layer didn't look like Elite, so it no longer draws anything over the game. That was the snow, sleet, fog and lightning, with cloud banks rendered in Blender. Planet visuals come from **EDCAS** for now (pre-flight → GET IT), and from ED Atmospheres (Killer Tofu) once it's released. Settings → Planet weather says so, and *"Computer, skies on"* just tells you it's off. The code stays in Canopy, switched off, in case it's ever wanted back.
+- The weather voice commands now point to EDCAS instead of asking you to install EDworld, which no longer draws clouds.
+- The Fuel Rats intro's status line wraps on a small viewscreen instead of running off the edges.
 - **The whole history, read aloud**: E.D. now reads every entry on the history card, from the introduction and motto through every date on the timeline to the closing line. That covers Elite Dangerous, the Fuel Rats and the Fatherhood. Before, E.D. read only a short summary. The reading is built from the timeline itself, so any entries added later are read too.
 - **No lines dropped**: through EDCoPilot, Canopy sends one entry at a time and waits for EDCoPilot to finish it before sending the next. With Windows' voice, it waits for each entry to end.
 - **Follow along**: the entry being read lights up and scrolls into view.
