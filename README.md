@@ -119,6 +119,10 @@ Canopy's own weather layer, drawn over the game: snow and sleet streaming past, 
 
 ## Planet weather: clouds, storms, aurora, snow
 
+**Since Elite's 4.5 update EDworld no longer draws clouds.** For planet visuals, use the **EDCAS client** ([edcas.de](https://edcas.de/client)): its shader mods add planet clouds, ground fog, wind-blown dust, ground tint and detail, and canopy frost. Canopy gets it for you from **pre-flight → GET IT**, checks its SHA-256 against the one published on edcas.de, keeps it updated, and starts it in the pre-flight line-up. First time in EDCAS, with Elite closed: **Settings → Game Graphics**, set the game folder, then **Shader Mods → Install**, and switch on the effects you want. Keep EDCAS running while you play. Canopy won't install EDworld over EDCAS's shader mods.
+
+The EDworld notes below are kept for when it is fixed.
+
 Canopy can install **EDworld** (by arturbac, free, MIT licence) for real volumetric clouds, cyclones, auroras and snow on worlds with an atmosphere. **Settings → Planet weather → INSTALL** (with Elite closed). It finds the game folder for Steam, Frontier and Epic, and a graphics mod already there (EDHM, ReShade, EDVR) keeps working behind it. **UNINSTALL** puts the folder back as it was.
 
 | Say | Does |

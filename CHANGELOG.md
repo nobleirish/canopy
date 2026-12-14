@@ -1,5 +1,14 @@
 # Canopy patch notes
 
+## 2.22.1: EDCAS for planet visuals (14 December 2026)
+- **EDCAS joins Canopy**: EDworld hasn't drawn clouds since Elite's 4.5 update, so Canopy now works with the **EDCAS client** (edcas.de) for planet visuals. Its shader mods add planet clouds, ground fog, wind-blown dust, ground tint and detail, and canopy frost.
+- **Pre-flight updates** has a fourth row, EDCAS. **GET IT** downloads it from edcas.de, checks it against the SHA-256 published on edcas.de, gives it a Start menu entry and opens it. **UPDATE** fetches a new build the same way; the old copy is kept as a `.old` file next to it. Close EDCAS before updating.
+- **The pre-flight line-up** starts EDCAS after SrvSurvey, so it's running when Elite starts. It's switched on once EDCAS is found or installed.
+- **Planet weather** in Settings says when EDCAS's shader mods are in the game folder. Canopy then won't install EDworld over them, so the two can't clash.
+- Voice: *"Computer, update EDCAS"*.
+- First-time setup in EDCAS, with Elite closed: **Settings → Game Graphics**, set the game folder (the one with EliteDangerous64.exe), then **Shader Mods → Install**, and switch on Planet Clouds and the rest. Keep EDCAS running while you play. After an EDCAS update, press **Update** under Shader Mods if it shows.
+- If the updater can't start a program, it now reports that instead of crashing.
+
 ## 2.22.0: Installer and updates (14 December 2026)
 - **Canopy Setup**: Canopy now comes as an installer (`Canopy-Setup-2.22.0.exe`). It installs for you alone with no admin rights needed, lets you pick the folder, adds Start menu and desktop shortcuts, and comes with an uninstaller. Your settings carry over from the zip version.
 - **Canopy updates itself**: it checks GitHub when it starts and every six hours. A new version downloads in the background and installs when you close Canopy, or straight away with **RESTART & UPDATE**. E.D. tells you when one's ready.
