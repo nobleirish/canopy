@@ -1,5 +1,11 @@
 # Canopy patch notes
 
+## 2.24.0: Community history (14 December 2026)
+- **Community history**: *"Computer, Fuel Rats history"* or *"Fatherhood history"* opens a card on the viewscreen. It shows the community's crest and motto, then a timeline from its founding to today, with sources listed at the bottom. E.D. reads a short version aloud, and tabs switch between the two communities. Also *"tell me about the Fuel Rats"*, *"who are the Fatherhood"*, or just *"history"* in a community theme.
+  - **The Fuel Rats**: Surly Badger's first post and the three-line code, the first rescue nine days later, the Pilots Federation's backing, the Snickers-bar ransom, Operation Neospike, 36 rescues a day, Operation Beyond the Void (a Guinness world record) and the 70,000th rescue.
+  - **The Fatherhood**: TK's idea late one night, the founding on 4 July 3303, Kolaga and Britnev Hub, the day the group went from about 50 members to 164, the Enigma Expedition, the move to Schwann Port in Hajangai, Lost Souls 3, and today's 6,800+ commanders under Wheaton's Law.
+- The Fuel Rats intro now shows what the motto means, *locate and save* (as Guinness World Records translates it).
+
 ## 2.23.0: The Fuel Rats (14 December 2026)
 - **The Fuel Rats theme**, for the Mischief: *we have fuel, you don't*. Their crest, traced to a sharp vector, in white with a fuel-amber glow on near-black. Along the top runs an amber-and-black hazard stripe, and a ratsignal beacon blinks in the corner. The crest sits behind the panels as a watermark: its lettering sways, the rat breathes, and a glint crosses it now and then.
 - **The crest on the viewscreen**: big and faint behind the standby card when nothing's playing, and a small badge in the bottom corner over a video.
