@@ -75,7 +75,7 @@ Put the panel in Borderless mode on the right side of your view, set the glass l
 
 When Canopy starts, the launcher asks how you're flying: **Desktop** (the panels as windows on your monitors, as before) or **VR** (the panels inside the headset, round the cockpit). Pick a theme there too, and tick *Remember my choice* to skip it next time. `Canopy.exe --vr` or `--desktop` skips the launcher (that's what Steam's launch options will use).
 
-**Themes:** Elite, Code Rain, Christmas, Nebula, Black Hole, Hex Neon and The Fatherhood. Any of them can take your own colour: pick one in the launcher (colour picker or hex code), or say *"Computer, theme colour hot pink"* or *"Computer, hex zero zero E five F F"*. Shields stay blue and danger stays red whatever the colour.
+**Themes:** Elite, Code Rain, Christmas, Nebula, Black Hole, Hex Neon, The Fatherhood and The Fuel Rats. Any of them can take your own colour: pick one in the launcher (colour picker or hex code), or say *"Computer, theme colour hot pink"* or *"Computer, hex zero zero E five F F"*. Shields stay blue and danger stays red whatever the colour.
 
 **Glass:** *"Computer, glass mode"* makes the panels see-through; *"solid mode"* makes them opaque. *"Clearer"* and *"darker"* step through clear, light, medium, heavy and solid, or say *"glass tint 40 percent"*.
 
@@ -423,6 +423,8 @@ Each hit flashes the bar, and the lost chunk stays white for a moment before dra
 - **Keys needed:** *Cycle next subsystem* and *Cycle previous subsystem* must have keyboard keys in Elite's controls.
 
 ## Red alert and Predator mode
+
+**New in 2.23:** The Fuel Rats theme, in black, white and fuel amber, with their crest on the viewscreen and a rescue-run intro (*"Computer, Fuel Rats theme"*).
 
 **New in 2.22:** Canopy comes as an installer and updates itself, and pre-flight updates SrvSurvey and EDCoPilot too, one click each, before you launch Elite.
 

@@ -1,5 +1,15 @@
 # Canopy patch notes
 
+## 2.23.0: The Fuel Rats (14 December 2026)
+- **The Fuel Rats theme**, for the Mischief: *we have fuel, you don't*. Their crest, traced to a sharp vector, in white with a fuel-amber glow on near-black. Along the top runs an amber-and-black hazard stripe, and a ratsignal beacon blinks in the corner. The crest sits behind the panels as a watermark: its lettering sways, the rat breathes, and a glint crosses it now and then.
+- **The crest on the viewscreen**: big and faint behind the standby card when nothing's playing, and a small badge in the bottom corner over a video.
+- **The rescue-run intro**, about twelve seconds:
+  - **The rescue**: a stranded commander's FUEL 0.00 T alarm flashes and their O2 counts down. The ratsignal goes out, then a rat drops out of supercruise in a flash: *"Fuel's on the way, CMDR."* A fuel limpet crosses, the transfer bar fills, and the alarm clears to FUEL 1.00 T.
+  - **The crest**: its rings and lettering sweep round in opposite directions, the rat lands with a flash, and three shockwaves go out. *"We have fuel."* The motto, COLLOCARE OCCASIONEM LIBERABUNTUR, types out letter by letter, then *"You don't. Any questions?"*
+  - **The end**: the crest glides away to the viewscreen. Click the intro to skip it.
+- Pick it in the launcher, or say *"Computer, Fuel Rats theme"*. *"Computer, Fuel Rats"*, *"we have fuel"* or *"rat signal"* plays the intro.
+- The crest is used with the Rats' blessing.
+
 ## 2.22.1: EDCAS for planet visuals (14 December 2026)
 - **EDCAS joins Canopy**: EDworld hasn't drawn clouds since Elite's 4.5 update, so Canopy now works with the **EDCAS client** (edcas.de) for planet visuals. Its shader mods add planet clouds, ground fog, wind-blown dust, ground tint and detail, and canopy frost.
 - **Pre-flight updates** has a fourth row, EDCAS. **GET IT** downloads it from edcas.de, checks it against the SHA-256 published on edcas.de, gives it a Start menu entry and opens it. **UPDATE** fetches a new build the same way; the old copy is kept as a `.old` file next to it. Close EDCAS before updating.
