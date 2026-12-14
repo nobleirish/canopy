@@ -1,5 +1,11 @@
 # Canopy patch notes
 
+## 2.24.1: E.D. reads the whole history (14 December 2026)
+- **The whole history, read aloud**: E.D. now reads every entry on the history card, from the introduction and motto through every date on the timeline to the closing line. That covers Elite Dangerous, the Fuel Rats and the Fatherhood. Before, E.D. read only a short summary. The reading is built from the timeline itself, so any entries added later are read too.
+- **No lines dropped**: through EDCoPilot, Canopy sends one entry at a time and waits for EDCoPilot to finish it before sending the next. With Windows' voice, it waits for each entry to end.
+- **Follow along**: the entry being read lights up and scrolls into view.
+- **Stop and start**: a **▶ READ / ■ STOP** button on the card. *"Computer, stop reading"* stops it, and so does plain *"stop"* while it's reading. Switching tabs or closing the card also stops it.
+
 ## 2.24.0: History, and the Elite power-up (14 December 2026)
 - **The Elite theme gets an intro**: the cockpit powers up. A cold-start boot list ticks through power plant, life support, thrusters, frame shift drive, sensors, shields, canopy and HUD. Then the HUD draws itself across the glass and light washes over the canopy. Canopy's own new emblem lights up: a canopy frame with a star in the glass, in a ring of HUD ticks. *"All systems online. o7, Commander."* About ten seconds. It plays when the theme comes on and at start-up, *"Computer, show intro"* plays it again, and a click skips it.
 - **Canopy's emblem on the viewscreen** in the Elite theme: faint behind the standby card, and a small badge in the corner over a video, in your HUD colour. It's an original design, not Frontier's logo.
