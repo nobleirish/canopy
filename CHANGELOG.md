@@ -1,5 +1,14 @@
 # Canopy patch notes
 
+## 2.26.0: The science officer, rewritten (16 December 2026)
+- **Hundreds of new lines**: about 90 star facts across every class, plus black holes and wormholes, spatial anomalies, Thargoids, Guardians, stations, settlements, fuel scooping and neutron jets. Real science, a dry joke, and E.D. stays in the cockpit with you.
+- **No more repeats**: lines are dealt like a deck of cards. You hear every line once before any comes round again, never the same one twice running, and the deck carries over when you restart Canopy.
+- **Quieter on the neutron highway**: the first neutron star gets the full story. After that E.D. stays quiet for two jumps in three, with a short quip (*"Neutron highway, junction 5. No services, plenty of radiation."*) or a new fact on the third. The same goes for any run of one kind of star, like red dwarf after red dwarf. Scooping and jet-cone lines come round now and then instead of in every system.
+- **Ship scans**: scan a clean ship and E.D. might crack a joke about it, from the Sidewinder to the Cutter. Never mid-fight, never about a wanted or hostile ship, at most once every three minutes. *"Computer, ship jokes off"* stops them.
+- **New places to talk about**: docking at a Coriolis, Orbis, Ocellus, outpost, asteroid base, fleet carrier, megaship or surface port; approaching a settlement; notable stellar phenomena and new codex finds; non-human signals and Thargoid ships you lock.
+- **One voice**: everything E.D. says now goes through EDCoPilot one line at a time, and waits for the last line to finish, so lines no longer talk over each other or get dropped. If EDCoPilot is starting up or restarting, lines wait their turn instead of Windows' voice reading them. Windows' voice is used only when EDCoPilot isn't running at all. EDCoPilot's own crew chatter can still add other voices: trim its crew chatter roster to just EDCoPilot if you want only E.D.
+- **Cleaner lines**: E.D. no longer starts every remark with "Science officer", and the temperature, mass and age come only now and then instead of every time.
+
 ## 2.25.0: Hostile scan (14 December 2026)
 - **Hostile scan**: outside Predator mode, a scan that shows a hostile sets off the alert. That's a ship that's wanted, has a warrant, is an enemy or a hunter, or is shooting at you. Red and blue police lights strobe round the viewscreen, then settle to a glow. A target card shows:
   - the ship's picture, or a target bracket if Canopy doesn't have one yet
