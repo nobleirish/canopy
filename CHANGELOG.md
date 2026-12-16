@@ -1,6 +1,11 @@
 # Canopy patch notes
 
-## 2.26.0: The science officer, rewritten, and the docking terminal (16 December 2026)
+## 2.26.0: The science officer, the docking terminal and the status report (16 December 2026)
+- **Status report, on the viewscreen**: the separate ship systems window is gone. *"E.D., status report"*, *"Computer, status report"*, Ctrl+Alt+S or the ship button now shows your own ship on the viewscreen, and E.D. reads it out:
+  - **Ship**: hull, shields, fuel and anything damaged.
+  - **Cargo**: each commodity and its tonnes, how full the hold is, with STOLEN and MISSION cargo marked. *"E.D., cargo"* or *"what are we carrying"* for just the hold.
+  - **Missions**: most urgent first, with time left, the job, the destination station and system (marked if redirected), what it needs and the reward. Under two hours is red and URGENT, under twelve amber, and expired ones sit at the bottom. *"E.D., missions"* for just the board. Missions accepted before Canopy started are found in your older journals.
+  - It's only about your own ship: targets are on the hostile card, and *"E.D., show target"* reads yours out.
 - **Docking terminal**: when you drop out of supercruise at a station or fleet carrier, or approach a settlement, the viewscreen opens a comms channel and types it out like an old terminal. It shows the link coming up, the station's name, class and system, and whether you're in the no-fire zone yet. Then it shows what to say: **"E.D., dock"** or **"E.D., make contact"**. The buttons on the card do the same.
   - It follows your request through: *request transmitted*, then **DOCKING GRANTED** with the pad number lit up big (and *"E.D., gear down"*), or **REQUEST DENIED** and why, in red, with the phrases to try again. It closes once you're docked or you leave, and doesn't greet the station you've just launched from.
   - New short phrases for docking: *"dock"*, *"make contact"*, *"hail the station"*, *"contact the tower"*, as well as *"request docking"*. They work after **E.D.** or after **Computer**.

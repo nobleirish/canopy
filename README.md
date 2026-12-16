@@ -320,7 +320,7 @@ Tip: make Canopy your one desktop shortcut. Double-click it, press Enter, then p
 
 ## Christmas lights
 
-All three screens (the radio, the viewscreen and the ship systems screen) get an animated pine garland, with baubles in the corners and fairy lights woven through that twinkle and flash little sparkles. If you'd rather have something lighter, a plain string of bulbs is also an option.
+Both screens (the radio and the viewscreen) get an animated pine garland, with baubles in the corners and fairy lights woven through that twinkle and flash little sparkles. If you'd rather have something lighter, a plain string of bulbs is also an option.
 
 - **When:** automatically from 1 December to 6 January, or set it always on or off in Systems → **CHRISTMAS LIGHTS**.
 - **Light colours:** multicolour, warm white, blue, red, green, gold, purple and pink, or ice white, chosen in Systems → **LIGHT COLOURS**.
@@ -394,22 +394,20 @@ E.D. makes sure you mean it:
 
 **"E.D., abort self-destruct"** (or just "abort") stops it at any point. It's locked out while docked.
 
-## Ship systems screen and enemy targeting
+## Status report and enemy targeting
 
-**Ship systems** has its own window, a third screen alongside the radio and the viewscreen, so YouTube keeps playing. Open it by saying *"E.D., ship status"* or *"Computer, ship status"*, pressing **Ctrl+Alt+S**, or using the ship button on the viewscreen. It has five tabs, so no page gets crowded:
-- **STATUS:** hull, shields, fuel, cargo, power pips, jump range, fire group, rebuy, and any damaged modules.
-- **CORE:** the core internals.
-- **WEAPONS:** hardpoints and utility mounts.
-- **OPTIONAL:** the optional internals.
-- **TARGET:** the ship you have locked: pilot, ship, rank, wanted status, bounty, shields, hull and subsystems. A red dot on the tab means something is locked.
+**Status report** (since 2.26 it replaces the separate ship systems window). Say *"E.D., status report"* or *"Computer, status report"*, press **Ctrl+Alt+S**, or use the ship button on the viewscreen. The viewscreen shows your own ship, and E.D. reads it out:
+- **Ship:** hull, shields, fuel, and anything damaged.
+- **Cargo:** each commodity and how many tonnes, how full the hold is, with **STOLEN** and **MISSION** cargo marked. *"E.D., cargo"* or *"what are we carrying"* shows just the hold.
+- **Missions:** most urgent first, with time left, the job, the destination station and system, what it needs and the reward. Under two hours is red and **URGENT**, under twelve is amber, and missions that have run out of time sit at the bottom. *"E.D., missions"* shows just the board. Missions accepted before Canopy started are picked up from your older journals.
 
-Each module is one line: its rating, name and health. Say *"E.D., show weapons"* (or *core*, *optional*) to switch tabs, *"E.D., damage report"* to hear what's hurt, and *"Computer, close the ship status"* to hide the window. Drag the title bar to move it; it remembers where you put it.
+*"E.D., damage report"* reads out what's hurt, and *"Computer, close the report"* hides it.
 
 **Enemy subsystems.** These need a target locked and fully scanned:
 - **Target one subsystem:** *"E.D., target their power plant"*, *"aim for the thrusters"*, *"target their FSD"*, *"knock out their weapons"*, *"target the power distributor / life support / sensors / fuel tank / cargo hatch"*. E.D. steps through the target's subsystems one tap at a time, all the way round. Big ships carry 13 or more, often with several of the same weapon, so a repeated name doesn't make it stop early. It reads the game's log straight after each tap so it never skips past a module. If the ship has no such subsystem, E.D. lists the ones it does have.
 - **List them all:** *"E.D., scan their modules"* goes round every subsystem once and reads out which are damaged.
 
-**Target card.** Outside Predator mode, YouTube stays clear: your locked target is on the ship systems screen's **TARGET** tab (*"E.D., show target"*, which also opens if you ask *"E.D., who is that"*). In Predator mode the card also comes up on the viewscreen. It shows:
+**Target card.** Outside Predator mode, *"E.D., show target"* (or *"who is that"*) reads out your locked target, and a wanted or hostile one gets the hostile card on the viewscreen. In Predator mode the full card comes up on the viewscreen. It shows:
 - **Shields** as a four-segment bar.
 - **Hull.**
 - **The subsystem you're aiming at**, with its health.
@@ -424,7 +422,7 @@ Each hit flashes the bar, and the lost chunk stays white for a moment before dra
 
 ## Red alert and Predator mode
 
-**New in 2.23:** The Fuel Rats theme, in black, white and fuel amber, with their crest on the viewscreen and a rescue-run intro (*"Computer, Fuel Rats theme"*). **New in 2.25:** Hostile scan. When a scan shows a wanted, enemy or hostile ship, the viewscreen strobes red and blue, a target card shows the ship (with its picture where Canopy has one), and E.D. says who it is. One-press buttons for weapons and modules; Canopy never arms, locks or fires by itself. **New in 2.26:** The science officer, rewritten: hundreds of lines that don't repeat, quieter on the neutron highway, black holes and wormholes, anomalies, Thargoids, stations, settlements and jokes about the ships you scan, all in E.D.'s one voice. Coming up to a station, a docking terminal types out on the viewscreen with what to say: *"E.D., dock"*.
+**New in 2.23:** The Fuel Rats theme, in black, white and fuel amber, with their crest on the viewscreen and a rescue-run intro (*"Computer, Fuel Rats theme"*). **New in 2.25:** Hostile scan. When a scan shows a wanted, enemy or hostile ship, the viewscreen strobes red and blue, a target card shows the ship (with its picture where Canopy has one), and E.D. says who it is. One-press buttons for weapons and modules; Canopy never arms, locks or fires by itself. **New in 2.26:** The science officer, rewritten: hundreds of lines that don't repeat, quieter on the neutron highway, black holes and wormholes, anomalies, Thargoids, stations, settlements and jokes about the ships you scan, all in E.D.'s one voice. Coming up to a station, a docking terminal types out on the viewscreen with what to say: *"E.D., dock"*. And *"E.D., status report"* shows your own ship, cargo and missions on the viewscreen, replacing the separate ship systems window.
 
 **New in 2.24:** the Elite theme opens with the cockpit powering up and Canopy's own emblem, and there's a history of the game from 1984 (*"Computer, Elite history"*) and of each community: *"Computer, Fuel Rats history"* or *"Fatherhood history"*.
 
