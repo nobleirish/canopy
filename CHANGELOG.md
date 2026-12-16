@@ -1,6 +1,10 @@
 # Canopy patch notes
 
-## 2.26.0: The science officer, rewritten (16 December 2026)
+## 2.26.0: The science officer, rewritten, and the docking terminal (16 December 2026)
+- **Docking terminal**: when you drop out of supercruise at a station or fleet carrier, or approach a settlement, the viewscreen opens a comms channel and types it out like an old terminal. It shows the link coming up, the station's name, class and system, and whether you're in the no-fire zone yet. Then it shows what to say: **"E.D., dock"** or **"E.D., make contact"**. The buttons on the card do the same.
+  - It follows your request through: *request transmitted*, then **DOCKING GRANTED** with the pad number lit up big (and *"E.D., gear down"*), or **REQUEST DENIED** and why, in red, with the phrases to try again. It closes once you're docked or you leave, and doesn't greet the station you've just launched from.
+  - New short phrases for docking: *"dock"*, *"make contact"*, *"hail the station"*, *"contact the tower"*, as well as *"request docking"*. They work after **E.D.** or after **Computer**.
+  - The viewscreen comes up by itself for it. Settings: `approach.enabled` and `approach.showScreen` in config.
 - **Hundreds of new lines**: about 90 star facts across every class, plus black holes and wormholes, spatial anomalies, Thargoids, Guardians, stations, settlements, fuel scooping and neutron jets. Real science, a dry joke, and E.D. stays in the cockpit with you.
 - **No more repeats**: lines are dealt like a deck of cards. You hear every line once before any comes round again, never the same one twice running, and the deck carries over when you restart Canopy.
 - **Quieter on the neutron highway**: the first neutron star gets the full story. After that E.D. stays quiet for two jumps in three, with a short quip (*"Neutron highway, junction 5. No services, plenty of radiation."*) or a new fact on the third. The same goes for any run of one kind of star, like red dwarf after red dwarf. Scooping and jet-cone lines come round now and then instead of in every system.
