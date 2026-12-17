@@ -16,6 +16,8 @@ Canopy puts three extra displays around your view and a two-voice crew at your c
 
 Music sources: **SoundCloud**, **Spotify**, **YouTube Music**, **internet radio** (thousands of FM and online stations) and **local files** (MP3, FLAC, WAV, OGG, Opus, M4A, AAC; WMA, AIFF, APE and more with the optional format pack), plus playlist files (.m3u, .pls). **Velrian**, the music of Canopy's maker, comes built in and plays with no account.
 
+E.D. hears what's playing and comments by genre, finds a genre on request (*"E.D., play some rock"*), and in a cargo ship talks trucking: *what are we hauling today?* Canopy's own voice can be any voice installed in Windows, with speed and pitch.
+
 It only *reads* the journal files the game writes for third-party tools. Nothing in the game is modified or injected.
 
 
