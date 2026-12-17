@@ -18,6 +18,8 @@ Music sources: **SoundCloud**, **Spotify**, **YouTube Music**, **internet radio*
 
 E.D. hears what's playing and comments by genre, finds a genre on request (*"E.D., play some rock"*), and in a cargo ship talks trucking: *what are we hauling today?* Canopy's own voice can be any voice installed in Windows, with speed and pitch.
 
+Your own videos (MP4, MKV, WebM, and AVI and others through the format pack) play on the viewscreen. In a cargo ship E.D. prices the hold at each market, calls out the profit on every sale, reads other commanders' chat like a CB radio and has a trucker's wit for interdictions.
+
 It only *reads* the journal files the game writes for third-party tools. Nothing in the game is modified or injected.
 
 
