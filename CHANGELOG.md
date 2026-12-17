@@ -1,6 +1,11 @@
 # Canopy patch notes
 
-## 2.26.0: The science officer, docking terminal, status report, ship holograms and Thargoid contact (16 December 2026)
+## 2.26.0: The science officer, docking terminal, status report, ship holograms and Thargoid contact (17 December 2026)
+- **Displays stay up until the target is gone**: the hostile card, the scan contact and its hologram, and the Thargoid warning no longer time out. They stay until you drop the lock, the target is destroyed, or you jump, go into or drop out of supercruise, dock or die. The docking terminal stays until you dock, leave the no-fire zone or go back into supercruise; once docked it still closes after a few seconds.
+- **Back to comms**: *"Computer, back to comms"*, *"Computer, close YouTube"*, *"stop video"* or *"end transmission"*, or the new **comms** button on the viewscreen bar, stops YouTube and puts the comms screen back, without hiding the viewscreen. *"Computer, hide the screen"* still hides the whole thing.
+- **Holograms, polished**: brighter, with a soft glow around the drawing. The ship tilts slowly as if turning in space, every few seconds a scan line sweeps it again, and now and then a slice of it glitches sideways.
+- **Thargoids, polished**: the Thargoid unfurls out of the static, its petals opening, with a pulsing green heart and rings of energy rippling out from it.
+- **Surface construction site**: a planetary construction site gets its own hologram in the docking terminal.
 - **Ship holograms**: your ship drawings now project onto the viewscreen like a hologram warming up: a bright line sweeps down, the image flickers and colour-splits, then it steadies and drifts, glowing in your HUD colour.
   - **Your own ship comes online** when you log in, swap ships at a shipyard, or launch for the first time in a session: the ship builds up big on the left while VESSEL LINK ESTABLISHED, its name, type and ident, hull, jump range, cargo and rebuy type out on the right, ending ALL SYSTEMS NOMINAL. E.D. says *"Velrian online, Commander."* About eight seconds; a click skips it.
   - **Scanning a ship**: a hostile ship builds up big behind the hostile card in the threat's colour. A clean ship, once its scan completes, gets a short hologram on the right and a CONTACT strip top-left with the ship, pilot, rank, faction and CLEAN, for seven seconds. While a video is playing, the clean-scan strip shows without the hologram.
