@@ -14,7 +14,7 @@ Canopy puts three extra displays around your view and a two-voice crew at your c
 - **Combat:** red alert, Predator (bounty hunter) mode, a live target readout with shields and hull, and a skull emblem with a one-liner for every kill.
 - **The look:** HUD colour themes for every activity, Christmas lights and a New Year countdown, and a pre-flight launcher that starts your tools in order.
 
-Music sources: **SoundCloud**, **Spotify**, **YouTube Music** and **local files** (MP3, FLAC, WAV, OGG, Opus, M4A, AAC; WMA, AIFF, APE and more with the optional format pack), plus playlist files (.m3u, .pls). **Velrian**, the music of Canopy's maker, comes built in and plays with no account.
+Music sources: **SoundCloud**, **Spotify**, **YouTube Music**, **internet radio** (thousands of FM and online stations) and **local files** (MP3, FLAC, WAV, OGG, Opus, M4A, AAC; WMA, AIFF, APE and more with the optional format pack), plus playlist files (.m3u, .pls). **Velrian**, the music of Canopy's maker, comes built in and plays with no account.
 
 It only *reads* the journal files the game writes for third-party tools. Nothing in the game is modified or injected.
 
@@ -43,7 +43,7 @@ Both come from the same file (`src/renderer/manual-data.js`). After editing it, 
    - SoundCloud: a track, a set (`soundcloud.com/artist/sets/name`) or a profile.
    - YouTube Music: any `music.youtube.com/playlist?list=…` link (regular YouTube playlists work too).
    - Spotify: any `open.spotify.com/playlist/…` link, or **SPOTIFY ⇣** to import all your playlists.
-   - **FOLDER +** adds a folder of your own tracks; **M3U +** adds a playlist file from another player.
+   - **FOLDER +** adds a folder of your own tracks; **M3U +** adds a playlist file from another player; **RADIO +** finds an internet radio station.
    - WMA, AIFF and other formats: **Systems → Music files → GET FORMAT PACK** (FFmpeg, downloaded once).
 3. **FLIGHT MODES** tab: pick a playlist for each mode. A mode left on "keep current" leaves the music alone. After a hyperspace jump, music returns to whatever played before it.
 4. Make several **presets** (Exploration run, Combat zone, Mining trip…) and switch between them.
