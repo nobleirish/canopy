@@ -18,7 +18,7 @@ Music sources: **SoundCloud**, **Spotify**, **YouTube Music**, **internet radio*
 
 E.D. hears what's playing and comments by genre, finds a genre on request (*"E.D., play some rock"*), and in a cargo ship talks trucking: *what are we hauling today?* Canopy's own voice can be any voice installed in Windows, with speed and pitch.
 
-Your own videos (MP4, MKV, WebM, and AVI and others through the format pack) play on the viewscreen. In a cargo ship E.D. prices the hold at each market, calls out the profit on every sale, reads other commanders' chat like a CB radio and has a trucker's wit for interdictions.
+**Free TV** on the viewscreen: around 300 free, ad-supported live channels (classic movies, westerns, sci-fi, docs, kids, news, sports, music), from official free-TV networks only. *"Computer, TV guide"*, *"watch classic movies"*, *"next channel"*. In a cargo ship E.D. prices the hold at each market, calls out the profit on every sale, reads other commanders' chat like a CB radio and has a trucker's wit for interdictions.
 
 It only *reads* the journal files the game writes for third-party tools. Nothing in the game is modified or injected.
 
@@ -603,3 +603,5 @@ npm run pack:win   # build the Windows folder in dist/
 **Copyright © 2026 Noble Irish. All rights reserved.** Canopy is not open source. You may download an official release and use it for your own personal play. You may not copy, modify, redistribute or reuse any part of the code, artwork or content without written permission. See [LICENSE](LICENSE) for the full terms. Third-party components keep their own licences, as listed there.
 
 Unofficial fan-made tool for Elite Dangerous; not affiliated with or endorsed by Frontier Developments.
+
+Third-party parts keep their own licences: the TV player uses [hls.js](https://github.com/video-dev/hls.js) (Apache-2.0; licence in `src/renderer/vendor/hls.js-LICENSE.txt`), and the free TV channel list comes from the [iptv-org](https://github.com/iptv-org/iptv) directory (public domain), kept to official free-TV networks. Channel names and logos belong to their owners.
