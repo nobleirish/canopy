@@ -231,11 +231,11 @@ Only one panel plays them at a time, so they never double up.
 
 The text is any phrase from the table above. Requests must be `POST` with the `X-Cockpit` header, so websites you visit can't send commands to it.
 
-## Today's brief
+## The brief
 
-The first time Canopy starts each day, a short news brief appears on the viewscreen and E.D. reads it out. Ask for it any time with **"Computer, news"** ("today's brief", "what's the news"); "close the news" hides it. Turn off the daily pop-up in the viewscreen settings → VOICE.
+Each Canopy update brings fresh Elite Dangerous news, plus a short item on what's new in Canopy itself. A new brief is offered once: E.D. asks **"Commander, there is a new brief. Would you like to hear it?"** and a **yes** (no wake word needed) reads just the stories you haven't heard; **not now** and it won't ask again. **"Computer, news"** plays the whole brief any time; **"Computer, upgrades"** (or "patch notes", "new features") plays what's new in Canopy. Untick "Ask me when there's a new brief" in the viewscreen settings → VOICE to stop being asked.
 
-The news lives in `src/news.json` and ships with each Canopy update, so every release can bring a better brief. Items can carry a countdown to a date on the commander's own clock, and switch to an "after" message once it passes. The first item: GTA VI unlocking at midnight local time on 19 November 2026.
+The news lives in `src/news.json` and ships with each Canopy update. Items have an id (each is offered once), a date range, and can carry a countdown to a date on the commander's own clock that switches to an "after" message once it passes. The item marked `"canopy": true` is the what's-new item.
 
 ## The quiz: easy, normal, legacy or live fire
 
