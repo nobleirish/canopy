@@ -18,7 +18,7 @@ Music sources: **SoundCloud**, **Spotify**, **YouTube Music**, **internet radio*
 
 E.D. hears what's playing and comments by genre, finds a genre on request (*"E.D., play some rock"*), and in a cargo ship talks trucking: *what are we hauling today?* Canopy's own voice can be any voice installed in Windows, with speed and pitch.
 
-**Free TV** on the viewscreen: around 300 free, ad-supported live channels (classic movies, westerns, sci-fi, docs, kids, news, sports, music), from official free-TV networks only. *"Computer, TV guide"*, *"watch classic movies"*, *"next channel"*. In a cargo ship E.D. prices the hold at each market, calls out the profit on every sale, reads other commanders' chat like a CB radio and has a trucker's wit for interdictions.
+**VR by voice**: *"Canopy, bring the radio closer"*, *"make the TV bigger"*, saved layouts, a glass menu in front of you or on your wrist, *"Canopy, pick"* to click where you look, and glowing hologram frames behind the panels. **Free TV** on the viewscreen: around 300 free, ad-supported live channels (classic movies, westerns, sci-fi, docs, kids, news, sports, music), from official free-TV networks only. *"Computer, TV guide"*, *"watch classic movies"*, *"next channel"*. In a cargo ship E.D. prices the hold at each market, calls out the profit on every sale, reads other commanders' chat like a CB radio and has a trucker's wit for interdictions.
 
 It only *reads* the journal files the game writes for third-party tools. Nothing in the game is modified or injected.
 
