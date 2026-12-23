@@ -1,6 +1,6 @@
 # Canopy patch notes
 
-## 2.27.1: the cockpit console, in Elite amber (19 December 2026)
+## 2.28.0: the cockpit console, ED Atmospheres and black holes (23 December 2026)
 
 > **VR is still in testing and isn't working yet.** Fly with Canopy in **Desktop** mode for now.
 
